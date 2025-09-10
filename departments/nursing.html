@@ -1,0 +1,528 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Nursing Department at PANRAF Hospital - 24/7 patient-centered care, recovery support, and compassionate nursing services with experienced staff.">
+    <meta name="keywords" content="nursing department, patient care, recovery support, medical nursing, hospital nursing, PANRAF">
+    <meta name="author" content="PANRAF Hospital">
+    
+    <title>Nursing Department - PANRAF Hospital</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="../assets/css/custom.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="../assets/img/favicon.ico">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="../index.html">
+                <i class="fas fa-hospital-alt me-2"></i>
+                PANRAF Hospital
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="../index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../about.html">About</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="departmentsDropdown" role="button" data-bs-toggle="dropdown">
+                            Departments
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="../departments.html">All Departments</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="nursing.html">Nursing</a></li>
+                            <li><a class="dropdown-item" href="lab.html">Laboratory</a></li>
+                            <li><a class="dropdown-item" href="radiology.html">Radiology</a></li>
+                            <li><a class="dropdown-item" href="dental.html">Dental</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../doctors.html">Doctors</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../nhis.html">NHIS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="../contact.html">Contact</a>
+                    </li>
+                </ul>
+                
+                <div class="d-flex">
+                    <a href="../appointments.html" class="btn btn-primary me-2">Book Appointment</a>
+                    <a href="../portal.html" class="btn btn-outline-primary">Patient Portal</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <section class="py-4 bg-light-custom" style="margin-top: 76px;">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a href="../index.html">Home</a></li>
+                    <li class="breadcrumb-item"><a href="../departments.html">Departments</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Nursing</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Department Header -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8" data-aos="fade-right">
+                    <div class="d-flex align-items-center mb-3">
+                        <i class="fas fa-user-nurse me-3" style="font-size: 3rem;"></i>
+                        <div>
+                            <h1 class="display-5 fw-bold mb-2">Nursing Department</h1>
+                            <p class="lead mb-0">Compassionate Care Around the Clock</p>
+                        </div>
+                    </div>
+                    <p class="mb-4">
+                        Our nursing department provides 24/7 patient-centered care with a team of experienced, licensed nurses dedicated to your comfort, recovery, and well-being.
+                    </p>
+                    <div class="d-flex flex-wrap gap-3">
+                        <a href="../appointments.html" class="btn btn-accent btn-lg">
+                            <i class="fas fa-calendar-check me-2"></i>
+                            Schedule Consultation
+                        </a>
+                        <a href="../contact.html" class="btn btn-outline-light btn-lg">
+                            <i class="fas fa-phone me-2"></i>
+                            Contact Department
+                        </a>
+                    </div>
+                </div>
+                <div class="col-lg-4" data-aos="fade-left">
+                    <div class="text-center">
+                        <i class="fas fa-heartbeat" style="font-size: 12rem; opacity: 0.3;"></i>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Department Overview -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5" data-aos="fade-up">
+                    <h2 class="display-6 fw-bold mb-3">Excellence in Nursing Care</h2>
+                    <p class="lead text-muted">
+                        Our nursing team combines clinical expertise with compassionate care to ensure every patient receives personalized attention and support throughout their healthcare journey.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-clock text-primary mb-3" style="font-size: 3rem;"></i>
+                            <h5>24/7 Care</h5>
+                            <p class="text-muted">Round-the-clock nursing care ensuring patients receive attention whenever needed.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-graduation-cap text-primary mb-3" style="font-size: 3rem;"></i>
+                            <h5>Expert Staff</h5>
+                            <p class="text-muted">Highly trained and licensed nurses with years of experience in various medical specialties.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-heart text-primary mb-3" style="font-size: 3rem;"></i>
+                            <h5>Compassionate Care</h5>
+                            <p class="text-muted">Patient-centered approach focusing on comfort, dignity, and emotional support.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Offered -->
+    <section class="py-5 bg-light-custom">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5" data-aos="fade-up">
+                    <h2 class="display-6 fw-bold mb-3">Our Nursing Services</h2>
+                    <p class="lead text-muted">
+                        Comprehensive nursing care covering all aspects of patient health and recovery.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="d-flex">
+                        <div class="flex-shrink-0">
+                            <i class="fas fa-pills text-primary" style="font-size: 2rem;"></i>
+                        </div>
+                        <div class="flex-grow-1 ms-3">
+                            <h5>Medication Administration</h5>
+                            <p class="text-muted">Safe and accurate medication management, including IV therapy and pain management protocols.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="150">
+                    <div class="d-flex">
+                        <div class="flex-shrink-0">
+                            <i class="fas fa-band-aid text-primary" style="font-size: 2rem;"></i>
+                        </div>
+                        <div class="flex-grow-1 ms-3">
+                            <h5>Wound Care</h5>
+                            <p class="text-muted">Expert wound assessment, dressing changes, and healing monitoring for optimal recovery.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="d-flex">
+                        <div class="flex-shrink-0">
+                            <i class="fas fa-heartbeat text-primary" style="font-size: 2rem;"></i>
+                        </div>
+                        <div class="flex-grow-1 ms-3">
+                            <h5>Vital Signs Monitoring</h5>
+                            <p class="text-muted">Continuous monitoring of patient vital signs and immediate response to changes in condition.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="250">
+                    <div class="d-flex">
+                        <div class="flex-shrink-0">
+                            <i class="fas fa-user-friends text-primary" style="font-size: 2rem;"></i>
+                        </div>
+                        <div class="flex-grow-1 ms-3">
+                            <h5>Patient Education</h5>
+                            <p class="text-muted">Comprehensive patient and family education on health conditions and care procedures.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="d-flex">
+                        <div class="flex-shrink-0">
+                            <i class="fas fa-ambulance text-primary" style="font-size: 2rem;"></i>
+                        </div>
+                        <div class="flex-grow-1 ms-3">
+                            <h5>Emergency Response</h5>
+                            <p class="text-muted">Rapid response to medical emergencies and critical care situations.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-6" data-aos="fade-up" data-aos-delay="350">
+                    <div class="d-flex">
+                        <div class="flex-shrink-0">
+                            <i class="fas fa-clipboard-check text-primary" style="font-size: 2rem;"></i>
+                        </div>
+                        <div class="flex-grow-1 ms-3">
+                            <h5>Care Coordination</h5>
+                            <p class="text-muted">Seamless coordination with doctors, specialists, and other healthcare team members.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Department Statistics -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-lg-8 mx-auto mb-5" data-aos="fade-up">
+                    <h2 class="display-6 fw-bold mb-3">Nursing Excellence by Numbers</h2>
+                    <p class="lead text-muted">
+                        Our commitment to quality nursing care is reflected in our performance metrics.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-3 col-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-center">
+                        <div class="display-4 fw-bold text-primary counter" data-target="45">0</div>
+                        <div class="text-muted">Registered Nurses</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-center">
+                        <div class="display-4 fw-bold text-primary counter" data-target="98">0</div>%
+                        <div class="text-muted">Patient Satisfaction</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-center">
+                        <div class="display-4 fw-bold text-primary counter" data-target="15">0</div>
+                        <div class="text-muted">Years Average Experience</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-4" data-aos="fade-up" data-aos-delay="400">
+                    <div class="text-center">
+                        <div class="display-4 fw-bold text-primary">24/7</div>
+                        <div class="text-muted">Availability</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Meet Our Team -->
+    <section class="py-5 bg-light-custom">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5" data-aos="fade-up">
+                    <h2 class="display-6 fw-bold mb-3">Meet Our Nursing Team</h2>
+                    <p class="lead text-muted">
+                        Our dedicated nursing professionals bring years of experience and unwavering commitment to patient care.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <div class="doctor-image mb-3">
+                                <i class="fas fa-user-nurse"></i>
+                            </div>
+                            <h5>Sarah Mitchell, RN</h5>
+                            <div class="text-accent mb-2">Head of Nursing</div>
+                            <p class="text-muted small">20+ years in critical care nursing with specialization in patient care coordination and staff development.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <div class="doctor-image mb-3">
+                                <i class="fas fa-user-nurse"></i>
+                            </div>
+                            <h5>James Rodriguez, RN</h5>
+                            <div class="text-accent mb-2">Emergency Nursing Specialist</div>
+                            <p class="text-muted small">Expert in emergency and trauma care with advanced certifications in critical care nursing.</p>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <div class="doctor-image mb-3">
+                                <i class="fas fa-user-nurse"></i>
+                            </div>
+                            <h5>Maria Thompson, RN</h5>
+                            <div class="text-accent mb-2">Pediatric Nursing Specialist</div>
+                            <p class="text-muted small">Specialized in pediatric care with expertise in family-centered nursing and child development.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Department -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8" data-aos="fade-right">
+                    <h3 class="mb-3">Need Nursing Care Information?</h3>
+                    <p class="mb-0">Contact our nursing department directly for questions about patient care, visiting hours, or specific nursing services.</p>
+                </div>
+                <div class="col-lg-4 text-lg-end" data-aos="fade-left">
+                    <a href="../contact.html" class="btn btn-accent btn-lg me-3">
+                        <i class="fas fa-phone me-2"></i>
+                        Contact Nursing
+                    </a>
+                    <a href="../appointments.html" class="btn btn-outline-light btn-lg">
+                        <i class="fas fa-calendar-plus me-2"></i>
+                        Schedule Visit
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Related Departments -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center mb-5" data-aos="fade-up">
+                    <h2 class="display-6 fw-bold mb-3">Related Departments</h2>
+                    <p class="lead text-muted">
+                        Our nursing department works closely with other departments to provide comprehensive care.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="row g-4">
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-flask text-primary mb-3" style="font-size: 2.5rem;"></i>
+                            <h5>Laboratory</h5>
+                            <p class="text-muted">Coordinated lab work and test result management.</p>
+                            <a href="lab.html" class="btn btn-outline-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-x-ray text-primary mb-3" style="font-size: 2.5rem;"></i>
+                            <h5>Radiology</h5>
+                            <p class="text-muted">Imaging services and diagnostic support.</p>
+                            <a href="radiology.html" class="btn btn-outline-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card h-100">
+                        <div class="card-body text-center">
+                            <i class="fas fa-file-medical text-primary mb-3" style="font-size: 2.5rem;"></i>
+                            <h5>Records</h5>
+                            <p class="text-muted">Patient information and medical records management.</p>
+                            <a href="records.html" class="btn btn-outline-primary">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-3">
+                        <i class="fas fa-hospital-alt me-2"></i>
+                        PANRAF Hospital
+                    </h5>
+                    <p class="mb-3">Providing compassionate care and advanced medical services to our community for over 25 years.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="../about.html">About Us</a></li>
+                        <li><a href="../services.html">Services</a></li>
+                        <li><a href="../doctors.html">Doctors</a></li>
+                        <li><a href="../appointments.html">Appointments</a></li>
+                        <li><a href="../careers.html">Careers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Departments</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="nursing.html">Nursing</a></li>
+                        <li><a href="lab.html">Laboratory</a></li>
+                        <li><a href="radiology.html">Radiology</a></li>
+                        <li><a href="dental.html">Dental</a></li>
+                        <li><a href="../departments.html">View All</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-4 mb-4">
+                    <h5>Contact Info</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <i class="fas fa-map-marker-alt me-2"></i>
+                            123 Healthcare Avenue, Medical District
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-phone me-2"></i>
+                            <a href="tel:+1234567890">+1 (234) 567-8900</a>
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-envelope me-2"></i>
+                            <a href="mailto:info@panrafhospital.com">info@panrafhospital.com</a>
+                        </li>
+                        <li class="mb-3">
+                            <i class="fas fa-clock me-2"></i>
+                            24/7 Emergency Services
+                        </li>
+                    </ul>
+                    
+                    <div class="newsletter">
+                        <h6>Newsletter</h6>
+                        <form id="newsletterForm" class="d-flex">
+                            <input type="email" class="form-control me-2" placeholder="Your email" required>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="my-4">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 PANRAF Hospital. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="../privacy.html" class="me-3">Privacy Policy</a>
+                    <a href="../terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="../assets/js/main.js"></script>
+</body>
+</html>

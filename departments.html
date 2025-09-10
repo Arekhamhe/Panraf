@@ -1,0 +1,445 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Explore all departments at PANRAF Hospital - from Nursing and Laboratory to Radiology and Dental care. Comprehensive healthcare services across 13 specialized departments.">
+    <meta name="keywords" content="hospital departments, medical services, nursing, laboratory, radiology, dental, optometry, NHIS, healthcare">
+    <meta name="author" content="PANRAF Hospital">
+    
+    <title>Departments - PANRAF Hospital</title>
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- AOS Animation Library -->
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="assets/css/custom.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/img/favicon.ico">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-light fixed-top">
+        <div class="container">
+            <a class="navbar-brand" href="index.html">
+                <i class="fas fa-hospital-alt me-2"></i>
+                PANRAF Hospital
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="about.html">About</a>
+                    </li>
+                    <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle active" href="#" id="departmentsDropdown" role="button" data-bs-toggle="dropdown">
+                            Departments
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="departments.html">All Departments</a></li>
+                            <li><hr class="dropdown-divider"></li>
+                            <li><a class="dropdown-item" href="departments/nursing.html">Nursing</a></li>
+                            <li><a class="dropdown-item" href="departments/lab.html">Laboratory</a></li>
+                            <li><a class="dropdown-item" href="departments/radiology.html">Radiology</a></li>
+                            <li><a class="dropdown-item" href="departments/dental.html">Dental</a></li>
+                        </ul>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="services.html">Services</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="doctors.html">Doctors</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="nhis.html">NHIS</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">Contact</a>
+                    </li>
+                </ul>
+                
+                <div class="d-flex">
+                    <a href="appointments.html" class="btn btn-primary me-2">Book Appointment</a>
+                    <a href="portal.html" class="btn btn-outline-primary">Patient Portal</a>
+                </div>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Breadcrumb -->
+    <section class="py-4 bg-light-custom" style="margin-top: 76px;">
+        <div class="container">
+            <nav aria-label="breadcrumb">
+                <ol class="breadcrumb mb-0">
+                    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+                    <li class="breadcrumb-item active" aria-current="page">Departments</li>
+                </ol>
+            </nav>
+        </div>
+    </section>
+
+    <!-- Page Header -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-8 mx-auto text-center" data-aos="fade-up">
+                    <h1 class="display-4 fw-bold mb-3">Our Departments</h1>
+                    <p class="lead">
+                        PANRAF Hospital offers comprehensive healthcare services across 13 specialized departments, each staffed with experienced professionals and equipped with state-of-the-art facilities.
+                    </p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Search and Filter -->
+    <section class="py-4 bg-light-custom">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-6 mx-auto">
+                    <div class="input-group">
+                        <input type="text" class="form-control" id="searchInput" placeholder="Search departments...">
+                        <button class="btn btn-outline-primary" type="button">
+                            <i class="fas fa-search"></i>
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Departments Grid -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4">
+                <!-- Administration Department -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="100">
+                    <div class="card department-card h-100 searchable">
+                        <i class="fas fa-users-cog"></i>
+                        <h5>Administration</h5>
+                        <p>Hospital management, patient registration, billing, and administrative support services to ensure smooth operations.</p>
+                        <a href="departments/admin.html" class="btn btn-outline-primary mt-auto">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Legal Department -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="150">
+                    <div class="card department-card h-100 searchable">
+                        <i class="fas fa-balance-scale"></i>
+                        <h5>Legal</h5>
+                        <p>Legal compliance, patient rights advocacy, medical ethics consultation, and regulatory affairs management.</p>
+                        <a href="departments/legal.html" class="btn btn-outline-primary mt-auto">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Nursing Department -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="200">
+                    <div class="card department-card h-100 searchable">
+                        <i class="fas fa-user-nurse"></i>
+                        <h5>Nursing</h5>
+                        <p>24/7 patient-centered care, recovery support, medication administration, and compassionate nursing services.</p>
+                        <a href="departments/nursing.html" class="btn btn-outline-primary mt-auto">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Laboratory Department -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="250">
+                    <div class="card department-card h-100 searchable">
+                        <i class="fas fa-flask"></i>
+                        <h5>Laboratory</h5>
+                        <p>Advanced diagnostic testing, blood analysis, microbiology, pathology, and clinical chemistry services.</p>
+                        <a href="departments/lab.html" class="btn btn-outline-primary mt-auto">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Radiology Department -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="300">
+                    <div class="card department-card h-100 searchable">
+                        <i class="fas fa-x-ray"></i>
+                        <h5>Radiology</h5>
+                        <p>Comprehensive imaging services including X-ray, CT scans, MRI, ultrasound, and interventional radiology.</p>
+                        <a href="departments/radiology.html" class="btn btn-outline-primary mt-auto">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Dental Department -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="350">
+                    <div class="card department-card h-100 searchable">
+                        <i class="fas fa-tooth"></i>
+                        <h5>Dental</h5>
+                        <p>Complete oral healthcare services from routine cleanings to complex dental procedures and oral surgery.</p>
+                        <a href="departments/dental.html" class="btn btn-outline-primary mt-auto">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Optometry Department -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="400">
+                    <div class="card department-card h-100 searchable">
+                        <i class="fas fa-eye"></i>
+                        <h5>Optometry</h5>
+                        <p>Comprehensive eye care services including examinations, vision correction, and treatment of eye conditions.</p>
+                        <a href="departments/optometry.html" class="btn btn-outline-primary mt-auto">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Kitchen Department -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="450">
+                    <div class="card department-card h-100 searchable">
+                        <i class="fas fa-utensils"></i>
+                        <h5>Kitchen</h5>
+                        <p>Nutritional meal planning, dietary services, therapeutic diets, and food safety management for patients and staff.</p>
+                        <a href="departments/kitchen.html" class="btn btn-outline-primary mt-auto">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Store Department -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="500">
+                    <div class="card department-card h-100 searchable">
+                        <i class="fas fa-boxes"></i>
+                        <h5>Store</h5>
+                        <p>Medical supplies management, inventory control, procurement, and distribution of hospital equipment and materials.</p>
+                        <a href="departments/store.html" class="btn btn-outline-primary mt-auto">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Records Department -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="550">
+                    <div class="card department-card h-100 searchable">
+                        <i class="fas fa-file-medical"></i>
+                        <h5>Records</h5>
+                        <p>Medical records management, patient information systems, data security, and health information services.</p>
+                        <a href="departments/records.html" class="btn btn-outline-primary mt-auto">View Details</a>
+                    </div>
+                </div>
+
+                <!-- NHIS Department -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="600">
+                    <div class="card department-card h-100 searchable">
+                        <i class="fas fa-shield-alt"></i>
+                        <h5>NHIS</h5>
+                        <p>National Health Insurance Scheme services, enrollment assistance, claims processing, and insurance coordination.</p>
+                        <a href="departments/nhis-dept.html" class="btn btn-outline-primary mt-auto">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Sanitary Department -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="650">
+                    <div class="card department-card h-100 searchable">
+                        <i class="fas fa-broom"></i>
+                        <h5>Sanitary</h5>
+                        <p>Environmental health services, infection control, waste management, and hospital hygiene maintenance.</p>
+                        <a href="departments/sanitary.html" class="btn btn-outline-primary mt-auto">View Details</a>
+                    </div>
+                </div>
+
+                <!-- Security Department -->
+                <div class="col-lg-4 col-md-6" data-aos="fade-up" data-aos-delay="700">
+                    <div class="card department-card h-100 searchable">
+                        <i class="fas fa-shield"></i>
+                        <h5>Security</h5>
+                        <p>24/7 hospital security services, patient safety, visitor management, and emergency response coordination.</p>
+                        <a href="departments/security.html" class="btn btn-outline-primary mt-auto">View Details</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Department Statistics -->
+    <section class="py-5 bg-light-custom">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-lg-8 mx-auto mb-5" data-aos="fade-up">
+                    <h2 class="display-6 fw-bold mb-3">Department Excellence</h2>
+                    <p class="lead text-muted">
+                        Our departments work together to provide comprehensive, coordinated care for every patient.
+                    </p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-md-3 col-6 mb-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="text-center">
+                        <div class="display-4 fw-bold text-primary counter" data-target="13">0</div>
+                        <div class="text-muted">Specialized Departments</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="text-center">
+                        <div class="display-4 fw-bold text-primary counter" data-target="150">0</div>+
+                        <div class="text-muted">Healthcare Professionals</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-4" data-aos="fade-up" data-aos-delay="300">
+                    <div class="text-center">
+                        <div class="display-4 fw-bold text-primary">24/7</div>
+                        <div class="text-muted">Available Services</div>
+                    </div>
+                </div>
+                <div class="col-md-3 col-6 mb-4" data-aos="fade-up" data-aos-delay="400">
+                    <div class="text-center">
+                        <div class="display-4 fw-bold text-primary counter" data-target="100">0</div>%
+                        <div class="text-muted">NHIS Coverage</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Call to Action -->
+    <section class="py-5 bg-primary text-white">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8" data-aos="fade-right">
+                    <h3 class="mb-3">Need Help Finding the Right Department?</h3>
+                    <p class="mb-0">Our staff is here to help you navigate our services and find the right department for your healthcare needs.</p>
+                </div>
+                <div class="col-lg-4 text-lg-end" data-aos="fade-left">
+                    <a href="contact.html" class="btn btn-accent btn-lg me-3">
+                        <i class="fas fa-phone me-2"></i>
+                        Contact Us
+                    </a>
+                    <a href="appointments.html" class="btn btn-outline-light btn-lg">
+                        <i class="fas fa-calendar-plus me-2"></i>
+                        Book Appointment
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="mb-3">
+                        <i class="fas fa-hospital-alt me-2"></i>
+                        PANRAF Hospital
+                    </h5>
+                    <p class="mb-3">Providing compassionate care and advanced medical services to our community for over 25 years.</p>
+                    <div class="social-links">
+                        <a href="#" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                        <a href="#" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                        <a href="#" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                    </div>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="services.html">Services</a></li>
+                        <li><a href="doctors.html">Doctors</a></li>
+                        <li><a href="appointments.html">Appointments</a></li>
+                        <li><a href="careers.html">Careers</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-2 col-md-6 mb-4">
+                    <h5>Departments</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="departments/nursing.html">Nursing</a></li>
+                        <li><a href="departments/lab.html">Laboratory</a></li>
+                        <li><a href="departments/radiology.html">Radiology</a></li>
+                        <li><a href="departments/dental.html">Dental</a></li>
+                        <li><a href="departments.html">View All</a></li>
+                    </ul>
+                </div>
+                
+                <div class="col-lg-4 mb-4">
+                    <h5>Contact Info</h5>
+                    <ul class="list-unstyled">
+                        <li class="mb-2">
+                            <i class="fas fa-map-marker-alt me-2"></i>
+                            123 Healthcare Avenue, Medical District
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-phone me-2"></i>
+                            <a href="tel:+1234567890">+1 (234) 567-8900</a>
+                        </li>
+                        <li class="mb-2">
+                            <i class="fas fa-envelope me-2"></i>
+                            <a href="mailto:info@panrafhospital.com">info@panrafhospital.com</a>
+                        </li>
+                        <li class="mb-3">
+                            <i class="fas fa-clock me-2"></i>
+                            24/7 Emergency Services
+                        </li>
+                    </ul>
+                    
+                    <div class="newsletter">
+                        <h6>Newsletter</h6>
+                        <form id="newsletterForm" class="d-flex">
+                            <input type="email" class="form-control me-2" placeholder="Your email" required>
+                            <button type="submit" class="btn btn-primary">
+                                <i class="fas fa-paper-plane"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            
+            <hr class="my-4">
+            
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0">&copy; 2024 PANRAF Hospital. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <a href="privacy.html" class="me-3">Privacy Policy</a>
+                    <a href="terms.html">Terms of Service</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- AOS Animation Library -->
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="assets/js/main.js"></script>
+    
+    <!-- Initialize Search -->
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const searchInput = document.getElementById('searchInput');
+            if (searchInput) {
+                searchInput.addEventListener('input', function() {
+                    const query = this.value.toLowerCase();
+                    const searchableItems = document.querySelectorAll('.searchable');
+                    
+                    searchableItems.forEach(item => {
+                        const text = item.textContent.toLowerCase();
+                        const parent = item.closest('.col-lg-4');
+                        
+                        if (text.includes(query)) {
+                            if (parent) parent.style.display = 'block';
+                        } else {
+                            if (parent) parent.style.display = 'none';
+                        }
+                    });
+                });
+            }
+        });
+    </script>
+</body>
+</html>
